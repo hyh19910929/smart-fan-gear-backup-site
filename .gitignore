@@ -1,0 +1,9 @@
+.vscode/
+.specstory/
+.env
+.env.*
+*.log
+*.pem
+*.key
+*secret*.json
+rclone.conf
